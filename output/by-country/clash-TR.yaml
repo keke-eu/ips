@@ -5,33 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇹🇷 土耳其 (Turkey) 01 - kele
-  type: vless
-  server: 104.239.72.115
-  port: 443
-  uuid: 50414e45-4c5f-5a45-5553-280b0a7588b1
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 2rzim6eyu4cs.eizekdesu9es.workers.dev
-  network: ws
-  ws-opts:
-    path: /stream/PANEL_ZEUS/280b0a7588b1/loc-3
-    headers:
-      Host: 2rzim6eyu4cs.eizekdesu9es.workers.dev
-- name: 🇹🇷 土耳其 (Turkey) 02 - kele
-  type: vless
-  server: 188.132.174.62
-  port: 42238
-  uuid: d63b4d0c-dbec-403a-8597-8b4ab557337d
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /websocket
-    headers:
-      Host: 188.132.174.62
-- name: 🇹🇷 土耳其 (Turkey) 03 - kele
   type: ss
   server: tr.subscriptionservice.ir
   port: 2089
@@ -44,15 +17,11 @@ proxy-groups:
   proxies:
   - AUTO
   - 🇹🇷 土耳其 (Turkey) 01 - kele
-  - 🇹🇷 土耳其 (Turkey) 02 - kele
-  - 🇹🇷 土耳其 (Turkey) 03 - kele
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
   - 🇹🇷 土耳其 (Turkey) 01 - kele
-  - 🇹🇷 土耳其 (Turkey) 02 - kele
-  - 🇹🇷 土耳其 (Turkey) 03 - kele
 rules:
 - MATCH,PROXIES
