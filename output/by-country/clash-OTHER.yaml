@@ -6,63 +6,21 @@ log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - kele
   type: vless
-  server: 172.67.160.192
+  server: 188.114.98.0
   port: 443
-  uuid: 2bcfbfba-b446-4ad5-93ad-72af9e008f61
+  uuid: 5f4e9bd0-4c9a-416b-92c3-ca43174728de
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: nuclear.us.kg
+  servername: farsnewsir.pages.dev
   network: ws
   ws-opts:
-    path: /free/103.101.153.32:443
+    path: /?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
     headers:
-      Host: nuclear.us.kg
+      Host: farsnewsir.pages.dev
 - name: 🌐 其他地区 (Other) 02 - kele
   type: vless
-  server: 172.64.149.65
-  port: 443
-  uuid: 5dc15e15-f285-4a9d-959b-0e4fbdd77b63
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: powered-by-surena.configfarsi695fcfe8a2e58.workers.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: powered-by-surena.configfarsi695fcfe8a2e58.workers.dev
-- name: 🌐 其他地区 (Other) 03 - kele
-  type: vless
-  server: 188.114.97.1
-  port: 443
-  uuid: 7f3a9c21-4b8e-4d01-a502-1a2b3c4d0311
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: orc.a56.me
-  network: ws
-  ws-opts:
-    path: /cdnws
-    headers:
-      Host: orc.a56.me
-- name: 🌐 其他地区 (Other) 04 - kele
-  type: vless
-  server: 104.21.14.232
-  port: 443
-  uuid: 2bcfbfba-b446-4ad5-93ad-72af9e008f61
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: nuclear.us.kg
-  network: ws
-  ws-opts:
-    path: /free/1.226.227.169:50001
-    headers:
-      Host: nuclear.us.kg
-- name: 🌐 其他地区 (Other) 05 - kele
-  type: vless
-  server: 104.17.210.74
+  server: 104.16.10.72
   port: 443
   uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   udp: true
@@ -71,121 +29,9 @@ proxies:
   servername: jp3.yohototo.top
   network: ws
   ws-opts:
-    path: tyxyws
+    path: /tyxyws
     headers:
       Host: jp3.yohototo.top
-- name: 🌐 其他地区 (Other) 06 - kele
-  type: vless
-  server: 104.18.32.47
-  port: 443
-  uuid: 55b3fd10-3658-40a2-8951-ec90932d1d30
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: sinavm2.soft10.ir
-  network: ws
-  ws-opts:
-    path: /SiNAVM-SiNAVM-SiNAVM-SiNAVM
-    headers:
-      Host: sinavm2.soft10.ir
-- name: 🌐 其他地区 (Other) 07 - kele
-  type: vless
-  server: 104.21.71.249
-  port: 443
-  uuid: 419032d7-2247-49c9-85c8-cc454b7c11d6
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: tiffany-capability-very-apartments.trycloudflare.com
-  network: ws
-  ws-opts:
-    path: /vl-419032d7
-    headers:
-      Host: tiffany-capability-very-apartments.trycloudflare.com
-- name: 🌐 其他地区 (Other) 08 - kele
-  type: vless
-  server: 172.64.147.154
-  port: 443
-  uuid: 5dc15e15-f285-4a9d-959b-0e4fbdd77b63
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: powered-by-surena.configfarsi695fcfe8a2e58.workers.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: powered-by-surena.configfarsi695fcfe8a2e58.workers.dev
-- name: 🌐 其他地区 (Other) 09 - kele
-  type: vless
-  server: 172.67.160.192
-  port: 443
-  uuid: 2bcfbfba-b446-4ad5-93ad-72af9e008f61
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: nuclear.us.kg
-  network: ws
-  ws-opts:
-    path: /free/1.226.227.169:50001
-    headers:
-      Host: nuclear.us.kg
-- name: 🌐 其他地区 (Other) 10 - kele
-  type: vless
-  server: 172.67.172.155
-  port: 443
-  uuid: 419032d7-2247-49c9-85c8-cc454b7c11d6
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: tiffany-capability-very-apartments.trycloudflare.com
-  network: ws
-  ws-opts:
-    path: /vl-419032d7
-    headers:
-      Host: tiffany-capability-very-apartments.trycloudflare.com
-- name: 🌐 其他地区 (Other) 11 - kele
-  type: vless
-  server: 104.18.41.190
-  port: 443
-  uuid: 16e80f38-e97e-4b14-ba89-77d87a3e637f
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ex3r.qzz.io
-  network: ws
-  ws-opts:
-    path: /sg-orcl
-    headers:
-      Host: ex3r.qzz.io
-- name: 🌐 其他地区 (Other) 12 - kele
-  type: vless
-  server: 172.64.146.66
-  port: 443
-  uuid: 16e80f38-e97e-4b14-ba89-77d87a3e637f
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ex3r.qzz.io
-  network: ws
-  ws-opts:
-    path: /sg-orcl
-    headers:
-      Host: ex3r.qzz.io
-- name: 🌐 其他地区 (Other) 13 - kele
-  type: vless
-  server: 104.24.225.89
-  port: 443
-  uuid: dbbed131-4ae8-4297-a102-438a2e19b0d9
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: GhzO7q51sn2b5e2I1670V7dmx.paGES.DEv
-  network: ws
-  ws-opts:
-    path: /vl/c5R0DRvdSoEZO90UjW3StIJxLpFWZod?ed=2560
-    headers:
-      Host: ghzo7q51sn2b5e2i1670v7dmx.pages.dev
 proxy-groups:
 - name: PROXIES
   type: select
@@ -193,17 +39,6 @@ proxy-groups:
   - AUTO
   - 🌐 其他地区 (Other) 01 - kele
   - 🌐 其他地区 (Other) 02 - kele
-  - 🌐 其他地区 (Other) 03 - kele
-  - 🌐 其他地区 (Other) 04 - kele
-  - 🌐 其他地区 (Other) 05 - kele
-  - 🌐 其他地区 (Other) 06 - kele
-  - 🌐 其他地区 (Other) 07 - kele
-  - 🌐 其他地区 (Other) 08 - kele
-  - 🌐 其他地区 (Other) 09 - kele
-  - 🌐 其他地区 (Other) 10 - kele
-  - 🌐 其他地区 (Other) 11 - kele
-  - 🌐 其他地区 (Other) 12 - kele
-  - 🌐 其他地区 (Other) 13 - kele
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -211,16 +46,5 @@ proxy-groups:
   proxies:
   - 🌐 其他地区 (Other) 01 - kele
   - 🌐 其他地区 (Other) 02 - kele
-  - 🌐 其他地区 (Other) 03 - kele
-  - 🌐 其他地区 (Other) 04 - kele
-  - 🌐 其他地区 (Other) 05 - kele
-  - 🌐 其他地区 (Other) 06 - kele
-  - 🌐 其他地区 (Other) 07 - kele
-  - 🌐 其他地区 (Other) 08 - kele
-  - 🌐 其他地区 (Other) 09 - kele
-  - 🌐 其他地区 (Other) 10 - kele
-  - 🌐 其他地区 (Other) 11 - kele
-  - 🌐 其他地区 (Other) 12 - kele
-  - 🌐 其他地区 (Other) 13 - kele
 rules:
 - MATCH,PROXIES
