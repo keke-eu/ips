@@ -4,31 +4,29 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇮🇷 IR 01 - kele
+- name: 🇱🇻 LV 01 - kele
   type: vless
-  server: 45.142.189.98
-  port: 443
-  uuid: 8e898e7b-158d-4505-a490-8e7ee8a81767
+  server: 45.38.143.210
+  port: 30584
+  uuid: cebc5f19-18d9-48e6-9029-fb4b04caf393
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: www.iran-technology.com
-  network: ws
-  ws-opts:
-    path: /ZxCvBnM!2345qWeRtYui1EN
-    headers:
-      Host: www.iran-technology.com
+  reality-opts:
+    public-key: 2hV4TY2ygvQ7ISa5o4u_FUKXzlIhLgbsScE8M1h0m3Y
+  servername: m.vk.com
+  client-fingerprint: edge
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇮🇷 IR 01 - kele
+  - 🇱🇻 LV 01 - kele
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
-  - 🇮🇷 IR 01 - kele
+  - 🇱🇻 LV 01 - kele
 rules:
 - MATCH,PROXIES
