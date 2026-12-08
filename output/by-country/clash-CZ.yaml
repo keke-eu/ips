@@ -6,34 +6,6 @@ log-level: info
 proxies:
 - name: 🇨🇿 CZ 01 - kele
   type: vless
-  server: 193.168.197.68
-  port: 443
-  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: aiyawoqushangtoule.dpdns.org
-  network: ws
-  ws-opts:
-    path: /pyip=ProxyIP.SE.CMLiussss.net
-    headers:
-      Host: aiyawoqushangtoule.dpdns.org
-- name: 🇨🇿 CZ 02 - kele
-  type: vless
-  server: 188.130.206.87
-  port: 443
-  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: aiyawoqushangtoule.dpdns.org
-  network: ws
-  ws-opts:
-    path: /pyip=ProxyIP.LV.CMLiussss.net
-    headers:
-      Host: aiyawoqushangtoule.dpdns.org
-- name: 🇨🇿 CZ 03 - kele
-  type: vless
   server: 95.182.80.144
   port: 8443
   uuid: 2db97b2a-8ce7-484c-99b2-51d96e563937
@@ -50,15 +22,11 @@ proxy-groups:
   proxies:
   - AUTO
   - 🇨🇿 CZ 01 - kele
-  - 🇨🇿 CZ 02 - kele
-  - 🇨🇿 CZ 03 - kele
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
   - 🇨🇿 CZ 01 - kele
-  - 🇨🇿 CZ 02 - kele
-  - 🇨🇿 CZ 03 - kele
 rules:
 - MATCH,PROXIES
