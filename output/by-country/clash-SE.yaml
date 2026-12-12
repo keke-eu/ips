@@ -17,7 +17,7 @@ proxies:
   servername: ''
 - name: 🇸🇪 SE 02 - kele
   type: vmess
-  server: 62.93.166.184
+  server: 138.199.55.230
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -27,19 +27,8 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇸🇪 SE 03 - kele
-  type: vmess
-  server: 62.93.166.184
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇸🇪 SE 04 - kele
   type: vless
-  server: 196.196.148.227
+  server: 153.56.228.241
   port: 443
   uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
   udp: true
@@ -48,7 +37,21 @@ proxies:
   reality-opts:
     public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
   servername: 6d0d3ct.se5.h1clayd.shop
-  client-fingerprint: firefox
+  client-fingerprint: chrome
+- name: 🇸🇪 SE 04 - kele
+  type: vless
+  server: 177.3.209.36
+  port: 443
+  uuid: 31bb50c4-06cf-43f0-a599-71cc3e76dc10
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: se3.mmgse.dynv6.net
+  network: ws
+  ws-opts:
+    path: /ws-direct-se3
+    headers:
+      Host: se3.mmgse.dynv6.net
 - name: 🇸🇪 SE 05 - kele
   type: vmess
   server: 62.93.166.184
@@ -62,7 +65,7 @@ proxies:
   servername: ''
 - name: 🇸🇪 SE 06 - kele
   type: vmess
-  server: 138.199.55.230
+  server: 62.93.166.184
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -70,18 +73,19 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇸🇪 SE 07 - kele
-  type: vmess
-  server: 138.199.55.230
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: vless
+  server: 153.56.228.241
+  port: 443
+  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  reality-opts:
+    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
+  servername: 6d0d3ct.se5.h1clayd.shop
+  client-fingerprint: chrome
 - name: 🇸🇪 SE 08 - kele
   type: vmess
   server: 62.93.166.184
@@ -95,7 +99,7 @@ proxies:
   servername: ''
 - name: 🇸🇪 SE 09 - kele
   type: vmess
-  server: 138.199.55.230
+  server: 62.93.166.184
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -103,7 +107,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇸🇪 SE 10 - kele
   type: vmess
   server: 62.93.166.184
@@ -117,7 +121,7 @@ proxies:
   servername: ''
 - name: 🇸🇪 SE 11 - kele
   type: vmess
-  server: 138.199.55.230
+  server: 62.93.166.184
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -127,17 +131,6 @@ proxies:
   skip-cert-verify: true
   servername: xmfhlpy.com
 - name: 🇸🇪 SE 12 - kele
-  type: vmess
-  server: 62.93.166.184
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇪 SE 13 - kele
   type: vmess
   server: 138.199.55.230
   port: 1270
@@ -165,7 +158,6 @@ proxy-groups:
   - 🇸🇪 SE 10 - kele
   - 🇸🇪 SE 11 - kele
   - 🇸🇪 SE 12 - kele
-  - 🇸🇪 SE 13 - kele
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -183,6 +175,5 @@ proxy-groups:
   - 🇸🇪 SE 10 - kele
   - 🇸🇪 SE 11 - kele
   - 🇸🇪 SE 12 - kele
-  - 🇸🇪 SE 13 - kele
 rules:
 - MATCH,PROXIES

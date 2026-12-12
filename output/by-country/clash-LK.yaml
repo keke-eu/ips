@@ -6,7 +6,72 @@ log-level: info
 proxies:
 - name: 🇱🇰 LK 01 - kele
   type: vless
-  server: 172.64.150.28
+  server: 104.18.30.133
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 02 - kele
+  type: vless
+  server: 170.114.46.6
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 03 - kele
+  type: vless
+  server: 8.6.112.86
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 04 - kele
+  type: vless
+  server: 104.18.30.133
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 05 - kele
+  type: vless
+  server: 104.18.30.133
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 06 - kele
+  type: vless
+  server: 104.26.13.54
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -23,11 +88,21 @@ proxy-groups:
   proxies:
   - AUTO
   - 🇱🇰 LK 01 - kele
+  - 🇱🇰 LK 02 - kele
+  - 🇱🇰 LK 03 - kele
+  - 🇱🇰 LK 04 - kele
+  - 🇱🇰 LK 05 - kele
+  - 🇱🇰 LK 06 - kele
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
   - 🇱🇰 LK 01 - kele
+  - 🇱🇰 LK 02 - kele
+  - 🇱🇰 LK 03 - kele
+  - 🇱🇰 LK 04 - kele
+  - 🇱🇰 LK 05 - kele
+  - 🇱🇰 LK 06 - kele
 rules:
 - MATCH,PROXIES
