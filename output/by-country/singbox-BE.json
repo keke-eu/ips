@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "outbounds": [
+    {
+      "type": "selector",
+      "tag": "select",
+      "outbounds": [
+        "auto",
+        "🇧🇪 BE 01 - kele",
+        "🇧🇪 BE 02 - kele",
+        "🇧🇪 BE 03 - kele",
+        "🇧🇪 BE 04 - kele",
+        "🇧🇪 BE 05 - kele",
+        "🇧🇪 BE 06 - kele",
+        "🇧🇪 BE 07 - kele",
+        "🇧🇪 BE 08 - kele",
+        "🇧🇪 BE 09 - kele",
+        "🇧🇪 BE 10 - kele"
+      ]
+    },
+    {
+      "type": "urltest",
+      "tag": "auto",
+      "outbounds": [
+        "🇧🇪 BE 01 - kele",
+        "🇧🇪 BE 02 - kele",
+        "🇧🇪 BE 03 - kele",
+        "🇧🇪 BE 04 - kele",
+        "🇧🇪 BE 05 - kele",
+        "🇧🇪 BE 06 - kele",
+        "🇧🇪 BE 07 - kele",
+        "🇧🇪 BE 08 - kele",
+        "🇧🇪 BE 09 - kele",
+        "🇧🇪 BE 10 - kele"
+      ],
+      "url": "https://www.google.com/generate_204"
+    },
+    {
+      "type": "direct",
+      "tag": "direct"
+    },
+    {
+      "type": "block",
+      "tag": "block"
+    }
+  ]
+}

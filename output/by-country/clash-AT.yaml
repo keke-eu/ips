@@ -16,12 +16,16 @@ proxies:
   skip-cert-verify: true
   servername: xmfhlpy.com
 - name: 🇦🇹 AT 02 - kele
-  type: ss
-  server: 152.53.1.57
-  port: 8388
-  cipher: chacha20-ietf-poly1305
-  password: AdawffFMHymlasRb0VOP3HFf7sTG5sJx
+  type: vmess
+  server: 154.47.19.225
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
 - name: 🇦🇹 AT 03 - kele
   type: vmess
   server: 154.47.19.225
@@ -35,8 +39,8 @@ proxies:
   servername: xmfhlpy.com
 - name: 🇦🇹 AT 04 - kele
   type: vmess
-  server: 154.47.19.225
-  port: 1270
+  server: 95.177.87.56
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -45,12 +49,16 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇦🇹 AT 05 - kele
-  type: ss
-  server: 82.110.60.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vmess
+  server: 95.177.87.46
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇦🇹 AT 06 - kele
   type: ss
   server: 82.110.60.9
@@ -60,52 +68,8 @@ proxies:
   udp: true
 - name: 🇦🇹 AT 07 - kele
   type: vmess
-  server: 154.47.19.225
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇦🇹 AT 08 - kele
-  type: vmess
-  server: 154.47.19.225
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇦🇹 AT 09 - kele
-  type: vmess
-  server: 154.47.19.225
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇦🇹 AT 10 - kele
-  type: vmess
-  server: 154.47.19.225
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇦🇹 AT 11 - kele
-  type: vmess
-  server: 154.47.19.225
-  port: 1270
+  server: 95.177.87.46
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -113,6 +77,24 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇦🇹 AT 08 - kele
+  type: vmess
+  server: 154.47.19.226
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇦🇹 AT 09 - kele
+  type: ss
+  server: 152.53.1.57
+  port: 8388
+  cipher: chacha20-ietf-poly1305
+  password: AdawffFMHymlasRb0VOP3HFf7sTG5sJx
+  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -127,8 +109,6 @@ proxy-groups:
   - 🇦🇹 AT 07 - kele
   - 🇦🇹 AT 08 - kele
   - 🇦🇹 AT 09 - kele
-  - 🇦🇹 AT 10 - kele
-  - 🇦🇹 AT 11 - kele
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -143,7 +123,5 @@ proxy-groups:
   - 🇦🇹 AT 07 - kele
   - 🇦🇹 AT 08 - kele
   - 🇦🇹 AT 09 - kele
-  - 🇦🇹 AT 10 - kele
-  - 🇦🇹 AT 11 - kele
 rules:
 - MATCH,PROXIES
