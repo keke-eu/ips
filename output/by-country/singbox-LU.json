@@ -6,14 +6,20 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇺🇸 美国 (United States) 01 (家宽) - kele"
+        "🇱🇺 LU 01 - kele",
+        "🇱🇺 LU 02 - kele",
+        "🇱🇺 LU 03 - kele",
+        "🇱🇺 LU 04 - kele"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇺🇸 美国 (United States) 01 (家宽) - kele"
+        "🇱🇺 LU 01 - kele",
+        "🇱🇺 LU 02 - kele",
+        "🇱🇺 LU 03 - kele",
+        "🇱🇺 LU 04 - kele"
       ],
       "url": "https://www.google.com/generate_204"
     },

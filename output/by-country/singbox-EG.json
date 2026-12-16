@@ -6,14 +6,22 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇪🇬 EG 01 - kele"
+        "🇪🇬 EG 01 - kele",
+        "🇪🇬 EG 02 - kele",
+        "🇪🇬 EG 03 - kele",
+        "🇪🇬 EG 04 - kele",
+        "🇪🇬 EG 05 - kele"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇪🇬 EG 01 - kele"
+        "🇪🇬 EG 01 - kele",
+        "🇪🇬 EG 02 - kele",
+        "🇪🇬 EG 03 - kele",
+        "🇪🇬 EG 04 - kele",
+        "🇪🇬 EG 05 - kele"
       ],
       "url": "https://www.google.com/generate_204"
     },

@@ -6,16 +6,20 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇧🇩 BD 01 - kele",
-        "🇧🇩 BD 02 - kele"
+        "🇨🇴 CO 01 - kele",
+        "🇨🇴 CO 02 - kele",
+        "🇨🇴 CO 03 - kele",
+        "🇨🇴 CO 04 - kele"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇧🇩 BD 01 - kele",
-        "🇧🇩 BD 02 - kele"
+        "🇨🇴 CO 01 - kele",
+        "🇨🇴 CO 02 - kele",
+        "🇨🇴 CO 03 - kele",
+        "🇨🇴 CO 04 - kele"
       ],
       "url": "https://www.google.com/generate_204"
     },
