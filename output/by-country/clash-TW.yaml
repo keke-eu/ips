@@ -28,7 +28,7 @@ proxies:
   servername: ''
 - name: 🇹🇼 中国台湾 (Taiwan) 03 - kele
   type: vmess
-  server: 136.176.200.15
+  server: 136.176.200.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -36,10 +36,10 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 136.176.200.15
+  servername: xmfhlpy.com
 - name: 🇹🇼 中国台湾 (Taiwan) 04 - kele
   type: vmess
-  server: 136.176.200.6
+  server: 136.176.200.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -50,8 +50,8 @@ proxies:
   servername: ''
 - name: 🇹🇼 中国台湾 (Taiwan) 05 - kele
   type: vmess
-  server: 136.176.200.6
-  port: 11371
+  server: 136.176.200.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -61,7 +61,7 @@ proxies:
   servername: ''
 - name: 🇹🇼 中国台湾 (Taiwan) 06 - kele
   type: vmess
-  server: 136.176.200.6
+  server: 136.176.200.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -69,26 +69,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇹🇼 中国台湾 (Taiwan) 07 - kele
-  type: vmess
-  server: 136.176.200.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 136.176.200.6
-- name: 🇹🇼 中国台湾 (Taiwan) 08 - kele
-  type: ss
-  server: 136.176.200.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇹🇼 中国台湾 (Taiwan) 09 - kele
   type: vmess
   server: 136.176.200.8
   port: 1270
@@ -99,10 +81,28 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇹🇼 中国台湾 (Taiwan) 08 - kele
+  type: ss
+  server: 136.176.200.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇹🇼 中国台湾 (Taiwan) 09 - kele
+  type: vmess
+  server: 136.176.200.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇹🇼 中国台湾 (Taiwan) 10 - kele
   type: vmess
-  server: 136.176.200.8
-  port: 1270
+  server: 136.176.200.6
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -134,8 +134,8 @@ proxies:
   servername: ''
 - name: 🇹🇼 中国台湾 (Taiwan) 13 - kele
   type: vmess
-  server: 136.176.200.6
-  port: 11371
+  server: 136.176.200.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -156,8 +156,8 @@ proxies:
   servername: ''
 - name: 🇹🇼 中国台湾 (Taiwan) 15 - kele
   type: vmess
-  server: 136.176.200.15
-  port: 11371
+  server: 136.176.200.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -189,7 +189,7 @@ proxies:
   servername: 136.176.200.6
 - name: 🇹🇼 中国台湾 (Taiwan) 18 - kele
   type: vmess
-  server: 136.176.200.15
+  server: 136.176.200.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -200,7 +200,7 @@ proxies:
   servername: ''
 - name: 🇹🇼 中国台湾 (Taiwan) 19 - kele
   type: vmess
-  server: 136.176.200.15
+  server: 136.176.200.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -212,6 +212,97 @@ proxies:
 - name: 🇹🇼 中国台湾 (Taiwan) 20 - kele
   type: vmess
   server: 136.176.200.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇹🇼 中国台湾 (Taiwan) 21 - kele
+  type: vmess
+  server: 136.176.200.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇹🇼 中国台湾 (Taiwan) 22 - kele
+  type: ss
+  server: 136.176.200.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇹🇼 中国台湾 (Taiwan) 23 - kele
+  type: vmess
+  server: 136.176.200.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇹🇼 中国台湾 (Taiwan) 24 - kele
+  type: vmess
+  server: 136.176.200.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇹🇼 中国台湾 (Taiwan) 25 - kele
+  type: ss
+  server: 136.176.200.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇹🇼 中国台湾 (Taiwan) 26 - kele
+  type: vmess
+  server: 136.176.200.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 136.176.200.6
+- name: 🇹🇼 中国台湾 (Taiwan) 27 - kele
+  type: vmess
+  server: 136.176.200.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇹🇼 中国台湾 (Taiwan) 28 - kele
+  type: vmess
+  server: 136.176.200.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇹🇼 中国台湾 (Taiwan) 29 - kele
+  type: vmess
+  server: 136.176.200.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -245,6 +336,15 @@ proxy-groups:
   - 🇹🇼 中国台湾 (Taiwan) 18 - kele
   - 🇹🇼 中国台湾 (Taiwan) 19 - kele
   - 🇹🇼 中国台湾 (Taiwan) 20 - kele
+  - 🇹🇼 中国台湾 (Taiwan) 21 - kele
+  - 🇹🇼 中国台湾 (Taiwan) 22 - kele
+  - 🇹🇼 中国台湾 (Taiwan) 23 - kele
+  - 🇹🇼 中国台湾 (Taiwan) 24 - kele
+  - 🇹🇼 中国台湾 (Taiwan) 25 - kele
+  - 🇹🇼 中国台湾 (Taiwan) 26 - kele
+  - 🇹🇼 中国台湾 (Taiwan) 27 - kele
+  - 🇹🇼 中国台湾 (Taiwan) 28 - kele
+  - 🇹🇼 中国台湾 (Taiwan) 29 - kele
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -270,5 +370,14 @@ proxy-groups:
   - 🇹🇼 中国台湾 (Taiwan) 18 - kele
   - 🇹🇼 中国台湾 (Taiwan) 19 - kele
   - 🇹🇼 中国台湾 (Taiwan) 20 - kele
+  - 🇹🇼 中国台湾 (Taiwan) 21 - kele
+  - 🇹🇼 中国台湾 (Taiwan) 22 - kele
+  - 🇹🇼 中国台湾 (Taiwan) 23 - kele
+  - 🇹🇼 中国台湾 (Taiwan) 24 - kele
+  - 🇹🇼 中国台湾 (Taiwan) 25 - kele
+  - 🇹🇼 中国台湾 (Taiwan) 26 - kele
+  - 🇹🇼 中国台湾 (Taiwan) 27 - kele
+  - 🇹🇼 中国台湾 (Taiwan) 28 - kele
+  - 🇹🇼 中国台湾 (Taiwan) 29 - kele
 rules:
 - MATCH,PROXIES

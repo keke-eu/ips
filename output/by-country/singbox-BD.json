@@ -6,14 +6,30 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇧🇩 BD 01 - kele"
+        "🇧🇩 BD 01 - kele",
+        "🇧🇩 BD 02 - kele",
+        "🇧🇩 BD 03 - kele",
+        "🇧🇩 BD 04 - kele",
+        "🇧🇩 BD 05 - kele",
+        "🇧🇩 BD 06 - kele",
+        "🇧🇩 BD 07 - kele",
+        "🇧🇩 BD 08 - kele",
+        "🇧🇩 BD 09 - kele"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇧🇩 BD 01 - kele"
+        "🇧🇩 BD 01 - kele",
+        "🇧🇩 BD 02 - kele",
+        "🇧🇩 BD 03 - kele",
+        "🇧🇩 BD 04 - kele",
+        "🇧🇩 BD 05 - kele",
+        "🇧🇩 BD 06 - kele",
+        "🇧🇩 BD 07 - kele",
+        "🇧🇩 BD 08 - kele",
+        "🇧🇩 BD 09 - kele"
       ],
       "url": "https://www.google.com/generate_204"
     },
