@@ -6,14 +6,20 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇹🇲 TM 01 - kele"
+        "🇹🇲 TM 01 - kele",
+        "🇹🇲 TM 02 - kele",
+        "🇹🇲 TM 03 - kele",
+        "🇹🇲 TM 04 - kele"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇹🇲 TM 01 - kele"
+        "🇹🇲 TM 01 - kele",
+        "🇹🇲 TM 02 - kele",
+        "🇹🇲 TM 03 - kele",
+        "🇹🇲 TM 04 - kele"
       ],
       "url": "https://www.google.com/generate_204"
     },
