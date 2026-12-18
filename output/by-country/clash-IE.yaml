@@ -6,10 +6,10 @@ log-level: info
 proxies:
 - name: 🇮🇪 IE 01 - kele
   type: ss
-  server: 168.63.59.158
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: EBR89GTXOv0eyVUx
+  server: 151.245.149.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇮🇪 IE 02 - kele
   type: ss
@@ -29,13 +29,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 151.245.149.15
-- name: 🇮🇪 IE 04 - kele
-  type: ss
-  server: 151.245.149.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -44,7 +37,6 @@ proxy-groups:
   - 🇮🇪 IE 01 - kele
   - 🇮🇪 IE 02 - kele
   - 🇮🇪 IE 03 - kele
-  - 🇮🇪 IE 04 - kele
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -53,6 +45,5 @@ proxy-groups:
   - 🇮🇪 IE 01 - kele
   - 🇮🇪 IE 02 - kele
   - 🇮🇪 IE 03 - kele
-  - 🇮🇪 IE 04 - kele
 rules:
 - MATCH,PROXIES
