@@ -16,16 +16,12 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇹🇭 TH 02 - kele
-  type: vmess
+  type: ss
   server: 158.173.247.130
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 - name: 🇹🇭 TH 03 - kele
   type: vmess
   server: 158.173.247.130
@@ -47,20 +43,18 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇹🇭 TH 05 - kele
-  type: vless
-  server: aisplay.ais.co.th
-  port: 80
-  uuid: 376a3c7f-f765-403d-ab16-b8ff7fed1f1a
+  type: vmess
+  server: 158.173.247.130
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
-  tls: false
+  tls: true
   skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /yay
-    headers:
-      Host: d37bawnvqx75hf.cloudfront.net
+  servername: xmfhlpy.com
 - name: 🇹🇭 TH 06 - kele
   type: vmess
   server: 158.173.247.130
@@ -73,52 +67,6 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇹🇭 TH 07 - kele
-  type: vmess
-  server: 158.173.247.130
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇹🇭 TH 08 - kele
-  type: vless
-  server: aisplay.ais.co.th
-  port: 80
-  uuid: 1c5c61e1-af38-4424-a445-fe0f607de15c
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /put
-    headers:
-      Host: ds6fb3q8fg3nh.cloudfront.net
-- name: 🇹🇭 TH 09 - kele
-  type: vmess
-  server: 158.173.247.130
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇹🇭 TH 10 - kele
-  type: vmess
-  server: 158.173.247.130
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇹🇭 TH 11 - kele
   type: vless
   server: aisplay.ais.co.th
   port: 80
@@ -131,7 +79,20 @@ proxies:
     path: /yay
     headers:
       Host: d37bawnvqx75hf.cloudfront.net
-- name: 🇹🇭 TH 12 - kele
+- name: 🇹🇭 TH 08 - kele
+  type: vless
+  server: aisplay.ais.co.th
+  port: 80
+  uuid: 376a3c7f-f765-403d-ab16-b8ff7fed1f1a
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /yay
+    headers:
+      Host: d37bawnvqx75hf.cloudfront.net
+- name: 🇹🇭 TH 09 - kele
   type: vmess
   server: 158.173.247.130
   port: 11371
@@ -141,7 +102,38 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
+- name: 🇹🇭 TH 10 - kele
+  type: vmess
+  server: 158.173.247.130
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇹🇭 TH 11 - kele
+  type: ss
+  server: 158.173.247.130
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇹🇭 TH 12 - kele
+  type: vless
+  server: aisplay.ais.co.th
+  port: 80
+  uuid: 1c5c61e1-af38-4424-a445-fe0f607de15c
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /put
+    headers:
+      Host: ds6fb3q8fg3nh.cloudfront.net
 - name: 🇹🇭 TH 13 - kele
   type: vless
   server: aisplay.ais.co.th
@@ -156,18 +148,16 @@ proxies:
     headers:
       Host: ds6fb3q8fg3nh.cloudfront.net
 - name: 🇹🇭 TH 14 - kele
-  type: vless
-  server: aisplay.ais.co.th
-  port: 80
-  uuid: 12a4595e-70f1-4bbe-8ae8-eae3363c4891
+  type: vmess
+  server: 158.173.247.130
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
-  tls: false
+  tls: true
   skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /ggf
-    headers:
-      Host: dz1wsoabehhmc.cloudfront.net
+  servername: ''
 - name: 🇹🇭 TH 15 - kele
   type: vmess
   server: 158.173.247.130
@@ -180,26 +170,6 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇹🇭 TH 16 - kele
-  type: ss
-  server: 158.173.247.130
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇹🇭 TH 17 - kele
-  type: vless
-  server: aisplay.ais.co.th
-  port: 80
-  uuid: 12a4595e-70f1-4bbe-8ae8-eae3363c4891
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /ggf
-    headers:
-      Host: dz1wsoabehhmc.cloudfront.net
-- name: 🇹🇭 TH 18 - kele
   type: vmess
   server: 158.173.247.130
   port: 11371
@@ -209,8 +179,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇹🇭 TH 19 - kele
+  servername: xmfhlpy.com
+- name: 🇹🇭 TH 17 - kele
   type: vless
   server: aisplay.ais.co.th
   port: 80
@@ -245,8 +215,6 @@ proxy-groups:
   - 🇹🇭 TH 15 - kele
   - 🇹🇭 TH 16 - kele
   - 🇹🇭 TH 17 - kele
-  - 🇹🇭 TH 18 - kele
-  - 🇹🇭 TH 19 - kele
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -269,7 +237,5 @@ proxy-groups:
   - 🇹🇭 TH 15 - kele
   - 🇹🇭 TH 16 - kele
   - 🇹🇭 TH 17 - kele
-  - 🇹🇭 TH 18 - kele
-  - 🇹🇭 TH 19 - kele
 rules:
 - MATCH,PROXIES
