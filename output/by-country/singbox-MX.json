@@ -6,14 +6,20 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇲🇽 MX 01 - kele"
+        "🇲🇽 MX 01 - kele",
+        "🇲🇽 MX 02 - kele",
+        "🇲🇽 MX 03 - kele",
+        "🇲🇽 MX 04 - kele"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇲🇽 MX 01 - kele"
+        "🇲🇽 MX 01 - kele",
+        "🇲🇽 MX 02 - kele",
+        "🇲🇽 MX 03 - kele",
+        "🇲🇽 MX 04 - kele"
       ],
       "url": "https://www.google.com/generate_204"
     },
