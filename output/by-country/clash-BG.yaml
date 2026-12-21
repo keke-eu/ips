@@ -5,14 +5,16 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇧🇬 BG 01 - kele
-  type: vless
-  server: 78.232.32.197
-  port: 443
-  uuid: 7b7eb5c3-dc0c-4016-ac34-1aabea0cbe30
+  type: vmess
+  server: 82.22.99.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: e2wvh8.qevdul.ir
+  servername: None
 - name: 🇧🇬 BG 02 - kele
   type: ss
   server: 82.22.99.9
@@ -21,6 +23,17 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇧🇬 BG 03 - kele
+  type: vmess
+  server: 82.22.99.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇬 BG 04 - kele
   type: vmess
   server: 82.22.99.15
   port: 11371
@@ -31,15 +44,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 82.22.99.15
-- name: 🇧🇬 BG 04 - kele
-  type: vless
-  server: 78.232.4.205
-  port: 443
-  uuid: 7b7eb5c3-dc0c-4016-ac34-1aabea0cbe30
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: e2wvh8.qevdul.ir
 proxy-groups:
 - name: PROXIES
   type: select
