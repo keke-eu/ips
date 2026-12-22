@@ -5,34 +5,30 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇳🇵 NP 01 - kele
+  type: vmess
+  server: 147.136.86.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇳🇵 NP 02 - kele
+  type: ss
+  server: 147.136.86.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇳🇵 NP 03 - kele
   type: ss
   server: 147.136.86.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇳🇵 NP 02 - kele
-  type: vmess
-  server: 147.136.86.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇳🇵 NP 03 - kele
-  type: vmess
-  server: 147.136.86.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
 - name: 🇳🇵 NP 04 - kele
   type: vmess
   server: 147.136.86.8
@@ -46,8 +42,8 @@ proxies:
   servername: ''
 - name: 🇳🇵 NP 05 - kele
   type: vmess
-  server: 147.136.86.8
-  port: 1270
+  server: 147.136.86.6
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -56,13 +52,28 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇳🇵 NP 06 - kele
-  type: ss
-  server: 147.136.86.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vmess
+  server: 147.136.86.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇳🇵 NP 07 - kele
+  type: vmess
+  server: 147.136.86.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇳🇵 NP 08 - kele
   type: vmess
   server: 147.136.86.6
   port: 11371
@@ -73,7 +84,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 🇳🇵 NP 08 - kele
+- name: 🇳🇵 NP 09 - kele
   type: vmess
   server: 147.136.86.8
   port: 1270
@@ -83,18 +94,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
-- name: 🇳🇵 NP 09 - kele
-  type: vmess
-  server: 147.136.86.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
+  servername: ''
 - name: 🇳🇵 NP 10 - kele
   type: vmess
   server: 147.136.86.8
@@ -118,6 +118,13 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇳🇵 NP 12 - kele
+  type: ss
+  server: 147.136.86.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇳🇵 NP 13 - kele
   type: vmess
   server: 147.136.86.8
   port: 1270
@@ -127,8 +134,19 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
+  servername: ''
+- name: 🇳🇵 NP 14 - kele
+  type: vmess
+  server: 147.136.86.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 🇳🇵 NP 13 - kele
+- name: 🇳🇵 NP 15 - kele
   type: vmess
   server: 147.136.86.6
   port: 11371
@@ -157,6 +175,8 @@ proxy-groups:
   - 🇳🇵 NP 11 - kele
   - 🇳🇵 NP 12 - kele
   - 🇳🇵 NP 13 - kele
+  - 🇳🇵 NP 14 - kele
+  - 🇳🇵 NP 15 - kele
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -175,5 +195,7 @@ proxy-groups:
   - 🇳🇵 NP 11 - kele
   - 🇳🇵 NP 12 - kele
   - 🇳🇵 NP 13 - kele
+  - 🇳🇵 NP 14 - kele
+  - 🇳🇵 NP 15 - kele
 rules:
 - MATCH,PROXIES
