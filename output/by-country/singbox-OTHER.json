@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "outbounds": [
+    {
+      "type": "selector",
+      "tag": "select",
+      "outbounds": [
+        "auto",
+        "🌐 其他地区 (Other) 01 - kele",
+        "🌐 其他地区 (Other) 02 - kele",
+        "🌐 其他地区 (Other) 03 - kele",
+        "🌐 其他地区 (Other) 04 - kele",
+        "🌐 其他地区 (Other) 05 - kele",
+        "🌐 其他地区 (Other) 06 - kele",
+        "🌐 其他地区 (Other) 07 - kele",
+        "🌐 其他地区 (Other) 08 - kele",
+        "🌐 其他地区 (Other) 09 - kele",
+        "🌐 其他地区 (Other) 10 - kele",
+        "🌐 其他地区 (Other) 11 - kele"
+      ]
+    },
+    {
+      "type": "urltest",
+      "tag": "auto",
+      "outbounds": [
+        "🌐 其他地区 (Other) 01 - kele",
+        "🌐 其他地区 (Other) 02 - kele",
+        "🌐 其他地区 (Other) 03 - kele",
+        "🌐 其他地区 (Other) 04 - kele",
+        "🌐 其他地区 (Other) 05 - kele",
+        "🌐 其他地区 (Other) 06 - kele",
+        "🌐 其他地区 (Other) 07 - kele",
+        "🌐 其他地区 (Other) 08 - kele",
+        "🌐 其他地区 (Other) 09 - kele",
+        "🌐 其他地区 (Other) 10 - kele",
+        "🌐 其他地区 (Other) 11 - kele"
+      ],
+      "url": "https://www.google.com/generate_204"
+    },
+    {
+      "type": "direct",
+      "tag": "direct"
+    },
+    {
+      "type": "block",
+      "tag": "block"
+    }
+  ]
+}
