@@ -17,7 +17,7 @@ proxies:
   servername: None
 - name: 🇳🇿 NZ 02 - kele
   type: vmess
-  server: 62.93.164.113
+  server: 151.241.36.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -25,14 +25,18 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: 151.241.36.8
 - name: 🇳🇿 NZ 03 - kele
-  type: ss
-  server: 151.241.36.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vmess
+  server: 151.241.36.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.241.36.15
 - name: 🇳🇿 NZ 04 - kele
   type: vmess
   server: 151.241.36.15
@@ -53,18 +57,7 @@ proxies:
   udp: true
 - name: 🇳🇿 NZ 06 - kele
   type: vmess
-  server: 151.241.36.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.241.36.15
-- name: 🇳🇿 NZ 07 - kele
-  type: vmess
-  server: 151.241.36.8
+  server: 62.93.164.113
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -72,7 +65,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 151.241.36.8
+  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
@@ -84,7 +77,6 @@ proxy-groups:
   - 🇳🇿 NZ 04 - kele
   - 🇳🇿 NZ 05 - kele
   - 🇳🇿 NZ 06 - kele
-  - 🇳🇿 NZ 07 - kele
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -96,6 +88,5 @@ proxy-groups:
   - 🇳🇿 NZ 04 - kele
   - 🇳🇿 NZ 05 - kele
   - 🇳🇿 NZ 06 - kele
-  - 🇳🇿 NZ 07 - kele
 rules:
 - MATCH,PROXIES

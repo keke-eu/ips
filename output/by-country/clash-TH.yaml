@@ -6,52 +6,6 @@ log-level: info
 proxies:
 - name: 🇹🇭 TH 01 - kele
   type: vmess
-  server: 82.110.49.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇹🇭 TH 02 - kele
-  type: vless
-  server: aisplay.ais.co.th
-  port: 80
-  uuid: 12a4595e-70f1-4bbe-8ae8-eae3363c4891
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /ggf
-    headers:
-      Host: dz1wsoabehhmc.cloudfront.net
-- name: 🇹🇭 TH 03 - kele
-  type: vmess
-  server: 82.110.49.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇹🇭 TH 04 - kele
-  type: vmess
-  server: 82.110.49.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇹🇭 TH 05 - kele
-  type: vmess
   server: 82.110.49.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -61,20 +15,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇹🇭 TH 06 - kele
-  type: vless
-  server: aisplay.ais.co.th
-  port: 80
-  uuid: 32fd1872-8ab2-44b8-ea16-183924347c12
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /hag
-    headers:
-      Host: dqui7e5fwurxg.cloudfront.net
-- name: 🇹🇭 TH 07 - kele
+- name: 🇹🇭 TH 02 - kele
   type: vmess
   server: 82.110.49.15
   port: 11371
@@ -85,6 +26,65 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
+- name: 🇹🇭 TH 03 - kele
+  type: vmess
+  server: 8.213.195.38
+  port: 31674
+  uuid: 59cb4547-90df-4a42-80a9-f610d15b0323
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /111
+    headers:
+      Host: None
+- name: 🇹🇭 TH 04 - kele
+  type: vmess
+  server: 82.110.49.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.110.49.17
+- name: 🇹🇭 TH 05 - kele
+  type: vmess
+  server: 82.110.49.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇹🇭 TH 06 - kele
+  type: vmess
+  server: 82.110.49.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇹🇭 TH 07 - kele
+  type: vmess
+  server: 82.110.49.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇹🇭 TH 08 - kele
   type: vmess
   server: 82.110.49.15
@@ -98,39 +98,6 @@ proxies:
   servername: ''
 - name: 🇹🇭 TH 09 - kele
   type: vmess
-  server: 82.110.49.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇹🇭 TH 10 - kele
-  type: vmess
-  server: 82.110.49.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇹🇭 TH 11 - kele
-  type: vmess
-  server: 82.110.49.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇹🇭 TH 12 - kele
-  type: vmess
   server: 82.110.49.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -140,17 +107,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇹🇭 TH 13 - kele
-  type: vmess
-  server: 82.110.49.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 82.110.49.17
 proxy-groups:
 - name: PROXIES
   type: select
@@ -165,10 +121,6 @@ proxy-groups:
   - 🇹🇭 TH 07 - kele
   - 🇹🇭 TH 08 - kele
   - 🇹🇭 TH 09 - kele
-  - 🇹🇭 TH 10 - kele
-  - 🇹🇭 TH 11 - kele
-  - 🇹🇭 TH 12 - kele
-  - 🇹🇭 TH 13 - kele
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -183,9 +135,5 @@ proxy-groups:
   - 🇹🇭 TH 07 - kele
   - 🇹🇭 TH 08 - kele
   - 🇹🇭 TH 09 - kele
-  - 🇹🇭 TH 10 - kele
-  - 🇹🇭 TH 11 - kele
-  - 🇹🇭 TH 12 - kele
-  - 🇹🇭 TH 13 - kele
 rules:
 - MATCH,PROXIES
