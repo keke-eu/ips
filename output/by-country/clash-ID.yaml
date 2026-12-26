@@ -28,8 +28,8 @@ proxies:
   servername: ''
 - name: 🇮🇩 ID 03 - kele
   type: vmess
-  server: 87.229.48.8
-  port: 1270
+  server: 87.229.48.15
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -39,8 +39,8 @@ proxies:
   servername: ''
 - name: 🇮🇩 ID 04 - kele
   type: vmess
-  server: 87.229.48.8
-  port: 1270
+  server: 87.229.48.15
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -50,19 +50,19 @@ proxies:
   servername: xmfhlpy.com
 - name: 🇮🇩 ID 05 - kele
   type: vmess
-  server: 87.229.48.6
-  port: 11371
+  server: 87.229.48.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇮🇩 ID 06 - kele
   type: vmess
-  server: 87.229.48.17
-  port: 1270
+  server: 87.229.48.6
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -72,8 +72,8 @@ proxies:
   servername: ''
 - name: 🇮🇩 ID 07 - kele
   type: vmess
-  server: 87.229.48.17
-  port: 1270
+  server: 87.229.48.6
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -105,8 +105,8 @@ proxies:
   servername: ''
 - name: 🇮🇩 ID 10 - kele
   type: vmess
-  server: 87.229.48.8
-  port: 1270
+  server: 87.229.48.6
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -124,29 +124,25 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇮🇩 ID 12 - kele
   type: vmess
-  server: 87.229.48.15
-  port: 11371
+  server: 87.229.48.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇮🇩 ID 13 - kele
-  type: vmess
-  server: 87.229.48.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: ss
+  server: 87.229.48.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 - name: 🇮🇩 ID 14 - kele
   type: vmess
   server: 87.229.48.6
@@ -157,69 +153,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇮🇩 ID 15 - kele
-  type: ss
-  server: 87.229.48.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇮🇩 ID 16 - kele
-  type: vmess
-  server: 87.229.48.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 87.229.48.17
-- name: 🇮🇩 ID 17 - kele
-  type: vmess
-  server: 87.229.48.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 🇮🇩 ID 18 - kele
-  type: vmess
-  server: 87.229.48.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 87.229.48.17
-- name: 🇮🇩 ID 19 - kele
-  type: vmess
-  server: 87.229.48.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇮🇩 ID 20 - kele
-  type: vmess
-  server: 87.229.48.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
@@ -239,12 +173,6 @@ proxy-groups:
   - 🇮🇩 ID 12 - kele
   - 🇮🇩 ID 13 - kele
   - 🇮🇩 ID 14 - kele
-  - 🇮🇩 ID 15 - kele
-  - 🇮🇩 ID 16 - kele
-  - 🇮🇩 ID 17 - kele
-  - 🇮🇩 ID 18 - kele
-  - 🇮🇩 ID 19 - kele
-  - 🇮🇩 ID 20 - kele
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -264,11 +192,5 @@ proxy-groups:
   - 🇮🇩 ID 12 - kele
   - 🇮🇩 ID 13 - kele
   - 🇮🇩 ID 14 - kele
-  - 🇮🇩 ID 15 - kele
-  - 🇮🇩 ID 16 - kele
-  - 🇮🇩 ID 17 - kele
-  - 🇮🇩 ID 18 - kele
-  - 🇮🇩 ID 19 - kele
-  - 🇮🇩 ID 20 - kele
 rules:
 - MATCH,PROXIES
