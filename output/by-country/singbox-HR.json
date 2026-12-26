@@ -6,14 +6,20 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇭🇷 HR 01 - kele"
+        "🇭🇷 HR 01 - kele",
+        "🇭🇷 HR 02 - kele",
+        "🇭🇷 HR 03 - kele",
+        "🇭🇷 HR 04 - kele"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇭🇷 HR 01 - kele"
+        "🇭🇷 HR 01 - kele",
+        "🇭🇷 HR 02 - kele",
+        "🇭🇷 HR 03 - kele",
+        "🇭🇷 HR 04 - kele"
       ],
       "url": "https://www.google.com/generate_204"
     },
