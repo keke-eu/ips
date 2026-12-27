@@ -13,7 +13,7 @@ proxies:
   udp: true
 - name: 🇲🇾 MY 02 - kele
   type: ss
-  server: 151.244.14.18
+  server: 151.244.14.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -41,8 +41,66 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇲🇾 MY 05 - kele
+  type: ss
+  server: 151.244.14.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇲🇾 MY 06 - kele
+  type: vmess
+  server: 152.233.3.33
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇲🇾 MY 07 - kele
   type: vmess
   server: 151.244.14.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇲🇾 MY 08 - kele
+  type: vmess
+  server: 151.244.14.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.244.14.8
+- name: 🇲🇾 MY 09 - kele
+  type: vmess
+  server: 152.233.3.33
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇲🇾 MY 10 - kele
+  type: ss
+  server: 151.244.14.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇲🇾 MY 11 - kele
+  type: vmess
+  server: 151.244.14.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -61,6 +119,12 @@ proxy-groups:
   - 🇲🇾 MY 03 - kele
   - 🇲🇾 MY 04 - kele
   - 🇲🇾 MY 05 - kele
+  - 🇲🇾 MY 06 - kele
+  - 🇲🇾 MY 07 - kele
+  - 🇲🇾 MY 08 - kele
+  - 🇲🇾 MY 09 - kele
+  - 🇲🇾 MY 10 - kele
+  - 🇲🇾 MY 11 - kele
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -71,5 +135,11 @@ proxy-groups:
   - 🇲🇾 MY 03 - kele
   - 🇲🇾 MY 04 - kele
   - 🇲🇾 MY 05 - kele
+  - 🇲🇾 MY 06 - kele
+  - 🇲🇾 MY 07 - kele
+  - 🇲🇾 MY 08 - kele
+  - 🇲🇾 MY 09 - kele
+  - 🇲🇾 MY 10 - kele
+  - 🇲🇾 MY 11 - kele
 rules:
 - MATCH,PROXIES
