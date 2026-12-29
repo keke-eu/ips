@@ -7,10 +7,8 @@
       "outbounds": [
         "auto",
         "🇯🇵 日本 (Japan) 01 (家宽) - kele",
-        "🇱🇺 LU 02 (家宽) - kele",
-        "🇭🇰 中国香港 (Hong Kong) 03 (家宽) - kele",
-        "🇺🇸 美国 (United States) 04 (家宽) - kele",
-        "🇭🇰 中国香港 (Hong Kong) 05 (家宽) - kele"
+        "🇺🇸 美国 (United States) 02 (家宽) - kele",
+        "🇭🇰 中国香港 (Hong Kong) 03 (家宽) - kele"
       ]
     },
     {
@@ -18,10 +16,8 @@
       "tag": "auto",
       "outbounds": [
         "🇯🇵 日本 (Japan) 01 (家宽) - kele",
-        "🇱🇺 LU 02 (家宽) - kele",
-        "🇭🇰 中国香港 (Hong Kong) 03 (家宽) - kele",
-        "🇺🇸 美国 (United States) 04 (家宽) - kele",
-        "🇭🇰 中国香港 (Hong Kong) 05 (家宽) - kele"
+        "🇺🇸 美国 (United States) 02 (家宽) - kele",
+        "🇭🇰 中国香港 (Hong Kong) 03 (家宽) - kele"
       ],
       "url": "https://www.google.com/generate_204"
     },
