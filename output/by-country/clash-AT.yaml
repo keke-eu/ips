@@ -5,15 +5,8 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇦🇹 AT 01 - kele
-  type: ss
-  server: 154.47.19.45
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇦🇹 AT 02 - kele
   type: vmess
-  server: 31.77.117.17
+  server: 95.177.87.58
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -21,11 +14,18 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: None
+- name: 🇦🇹 AT 02 - kele
+  type: ss
+  server: 154.47.19.43
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: 🇦🇹 AT 03 - kele
   type: vmess
-  server: 95.177.87.56
-  port: 11371
+  server: 31.77.117.17
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -52,20 +52,16 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇦🇹 AT 06 - kele
-  type: vmess
-  server: 82.110.60.26
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: ss
+  server: 154.47.19.45
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
 - name: 🇦🇹 AT 07 - kele
   type: vmess
   server: 95.177.87.46
-  port: 11371
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -74,100 +70,6 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇦🇹 AT 08 - kele
-  type: vmess
-  server: 82.110.60.105
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 82.110.60.105
-- name: 🇦🇹 AT 09 - kele
-  type: ss
-  server: 154.47.19.33
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇦🇹 AT 10 - kele
-  type: vmess
-  server: 95.177.87.58
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇦🇹 AT 11 - kele
-  type: vmess
-  server: 82.110.60.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇦🇹 AT 12 - kele
-  type: vmess
-  server: 82.110.60.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 82.110.60.6
-- name: 🇦🇹 AT 13 - kele
-  type: ss
-  server: 154.47.19.38
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇦🇹 AT 14 - kele
-  type: vmess
-  server: 82.110.60.44
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 82.110.60.44
-- name: 🇦🇹 AT 15 - kele
-  type: ss
-  server: 95.177.87.58
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇦🇹 AT 16 - kele
-  type: ss
-  server: 154.47.19.43
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇦🇹 AT 17 - kele
-  type: vmess
-  server: 82.110.60.105
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇦🇹 AT 18 - kele
   type: vmess
   server: 82.110.60.89
   port: 1270
@@ -178,6 +80,64 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇦🇹 AT 09 - kele
+  type: vmess
+  server: 82.110.60.33
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇦🇹 AT 10 - kele
+  type: vmess
+  server: 82.110.60.26
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇦🇹 AT 11 - kele
+  type: ss
+  server: 154.47.19.33
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇦🇹 AT 12 - kele
+  type: vmess
+  server: 82.110.60.105
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇦🇹 AT 13 - kele
+  type: ss
+  server: 82.110.60.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇦🇹 AT 14 - kele
+  type: vmess
+  server: 82.110.60.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
 proxy-groups:
 - name: PROXIES
   type: select
@@ -197,10 +157,6 @@ proxy-groups:
   - 🇦🇹 AT 12 - kele
   - 🇦🇹 AT 13 - kele
   - 🇦🇹 AT 14 - kele
-  - 🇦🇹 AT 15 - kele
-  - 🇦🇹 AT 16 - kele
-  - 🇦🇹 AT 17 - kele
-  - 🇦🇹 AT 18 - kele
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -220,9 +176,5 @@ proxy-groups:
   - 🇦🇹 AT 12 - kele
   - 🇦🇹 AT 13 - kele
   - 🇦🇹 AT 14 - kele
-  - 🇦🇹 AT 15 - kele
-  - 🇦🇹 AT 16 - kele
-  - 🇦🇹 AT 17 - kele
-  - 🇦🇹 AT 18 - kele
 rules:
 - MATCH,PROXIES
