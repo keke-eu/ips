@@ -6,7 +6,7 @@ log-level: info
 proxies:
 - name: 🇧🇪 BE 01 - kele
   type: vmess
-  server: 188.191.111.8
+  server: 188.191.111.48
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -16,55 +16,8 @@ proxies:
   skip-cert-verify: true
   servername: None
 - name: 🇧🇪 BE 02 - kele
-  type: ss
-  server: 82.152.192.87
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇧🇪 BE 03 - kele
   type: vmess
-  server: 82.152.192.207
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇧🇪 BE 04 - kele
-  type: ss
-  server: 188.191.111.29
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇧🇪 BE 05 - kele
-  type: vmess
-  server: 82.152.192.50
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇧🇪 BE 06 - kele
-  type: vmess
-  server: 82.152.192.183
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 82.152.192.183
-- name: 🇧🇪 BE 07 - kele
-  type: vmess
-  server: 82.152.192.249
+  server: 188.191.111.38
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -72,8 +25,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇧🇪 BE 08 - kele
+  servername: /?Telegram---@pirozi_ArGaP---@pirozi_ArGaP---@pirozi_ArGaP---@pirozi_ArGaP
+- name: 🇧🇪 BE 03 - kele
   type: vmess
   server: 82.152.192.118
   port: 1270
@@ -83,81 +36,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 82.152.192.118
-- name: 🇧🇪 BE 09 - kele
-  type: ss
-  server: 188.191.111.39
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇧🇪 BE 10 - kele
-  type: vmess
-  server: 82.152.192.66
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
   servername: ''
-- name: 🇧🇪 BE 11 - kele
-  type: vmess
-  server: 82.152.192.38
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇧🇪 BE 12 - kele
-  type: vmess
-  server: 82.152.192.94
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇧🇪 BE 13 - kele
-  type: vmess
-  server: 82.152.192.161
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 82.152.192.161
-- name: 🇧🇪 BE 14 - kele
-  type: vmess
-  server: 82.152.192.31
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇧🇪 BE 15 - kele
-  type: vmess
-  server: 82.152.192.151
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇧🇪 BE 16 - kele
+- name: 🇧🇪 BE 04 - kele
   type: vmess
   server: 82.152.192.201
   port: 1270
@@ -168,9 +48,141 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 82.152.192.201
+- name: 🇧🇪 BE 05 - kele
+  type: vmess
+  server: 82.152.192.31
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇧🇪 BE 06 - kele
+  type: vmess
+  server: 82.152.192.79
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇧🇪 BE 07 - kele
+  type: vmess
+  server: 82.152.192.183
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇪 BE 08 - kele
+  type: vmess
+  server: 82.152.192.177
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.152.192.177
+- name: 🇧🇪 BE 09 - kele
+  type: vmess
+  server: 82.152.192.66
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇪 BE 10 - kele
+  type: vmess
+  server: 82.152.192.64
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇪 BE 11 - kele
+  type: vmess
+  server: 82.152.192.207
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.152.192.207
+- name: 🇧🇪 BE 12 - kele
+  type: vmess
+  server: 188.191.111.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇧🇪 BE 13 - kele
+  type: vmess
+  server: 82.152.192.207
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇧🇪 BE 14 - kele
+  type: vmess
+  server: 82.152.192.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇧🇪 BE 15 - kele
+  type: vmess
+  server: 82.152.192.94
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇧🇪 BE 16 - kele
+  type: vmess
+  server: 82.152.192.108
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇧🇪 BE 17 - kele
   type: vmess
-  server: 82.152.192.118
+  server: 82.152.192.38
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -181,7 +193,7 @@ proxies:
   servername: ''
 - name: 🇧🇪 BE 18 - kele
   type: vmess
-  server: 82.152.192.191
+  server: 82.152.192.151
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -192,15 +204,15 @@ proxies:
   servername: None
 - name: 🇧🇪 BE 19 - kele
   type: vmess
-  server: 82.152.192.151
-  port: 11371
+  server: 82.152.192.161
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 82.152.192.151
+  servername: ''
 - name: 🇧🇪 BE 20 - kele
   type: vmess
   server: 188.191.111.16
@@ -214,79 +226,6 @@ proxies:
   servername: ''
 - name: 🇧🇪 BE 21 - kele
   type: vmess
-  server: 82.152.192.225
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇧🇪 BE 22 - kele
-  type: ss
-  server: 188.191.111.49
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇧🇪 BE 23 - kele
-  type: vmess
-  server: 82.152.192.52
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇧🇪 BE 24 - kele
-  type: vmess
-  server: 82.152.192.231
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇧🇪 BE 25 - kele
-  type: vmess
-  server: 82.152.192.79
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇧🇪 BE 26 - kele
-  type: vmess
-  server: 82.152.192.64
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 82.152.192.64
-- name: 🇧🇪 BE 27 - kele
-  type: vmess
-  server: 188.191.111.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇧🇪 BE 28 - kele
-  type: vmess
   server: 82.152.192.191
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -295,63 +234,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 82.152.192.191
-- name: 🇧🇪 BE 29 - kele
-  type: vmess
-  server: 82.152.192.183
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇧🇪 BE 30 - kele
-  type: vmess
-  server: 82.152.192.225
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 82.152.192.225
-- name: 🇧🇪 BE 31 - kele
-  type: vmess
-  server: 82.152.192.153
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇧🇪 BE 32 - kele
-  type: vmess
-  server: 82.152.192.110
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 82.152.192.110
-- name: 🇧🇪 BE 33 - kele
-  type: vmess
-  server: 82.152.192.161
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇧🇪 BE 34 - kele
+  servername: None
+- name: 🇧🇪 BE 22 - kele
   type: vmess
   server: 82.152.192.177
   port: 1270
@@ -362,29 +246,14 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇧🇪 BE 35 - kele
-  type: vmess
-  server: 82.152.192.52
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+- name: 🇧🇪 BE 23 - kele
+  type: ss
+  server: 82.152.192.87
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇧🇪 BE 36 - kele
-  type: vmess
-  server: 188.191.111.26
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇧🇪 BE 37 - kele
+- name: 🇧🇪 BE 24 - kele
   type: vmess
   server: 82.152.192.207
   port: 11371
@@ -394,11 +263,22 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 82.152.192.207
-- name: 🇧🇪 BE 38 - kele
+  servername: ''
+- name: 🇧🇪 BE 25 - kele
   type: vmess
-  server: 82.152.192.43
-  port: 11371
+  server: 188.191.111.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇧🇪 BE 26 - kele
+  type: vmess
+  server: 82.152.192.249
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -406,40 +286,14 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇧🇪 BE 39 - kele
-  type: vmess
-  server: 82.152.192.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+- name: 🇧🇪 BE 27 - kele
+  type: ss
+  server: 188.191.111.29
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇧🇪 BE 40 - kele
-  type: vmess
-  server: 188.191.111.38
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: /?Telegram---@pirozi_ArGaP---@pirozi_ArGaP---@pirozi_ArGaP---@pirozi_ArGaP
-- name: 🇧🇪 BE 41 - kele
-  type: vmess
-  server: 188.191.111.48
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇧🇪 BE 42 - kele
+- name: 🇧🇪 BE 28 - kele
   type: vmess
   server: 82.152.192.167
   port: 11371
@@ -450,10 +304,21 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇧🇪 BE 43 - kele
+- name: 🇧🇪 BE 29 - kele
   type: vmess
-  server: 82.152.192.207
-  port: 11371
+  server: 82.152.192.153
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇪 BE 30 - kele
+  type: vmess
+  server: 82.152.192.52
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -461,7 +326,18 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇧🇪 BE 44 - kele
+- name: 🇧🇪 BE 31 - kele
+  type: vmess
+  server: 82.152.192.225
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇪 BE 32 - kele
   type: vmess
   server: 82.152.192.92
   port: 11371
@@ -472,9 +348,9 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇧🇪 BE 45 - kele
+- name: 🇧🇪 BE 33 - kele
   type: vmess
-  server: 82.152.192.64
+  server: 82.152.192.43
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -483,9 +359,31 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇧🇪 BE 46 - kele
+- name: 🇧🇪 BE 34 - kele
   type: vmess
-  server: 82.152.192.108
+  server: 188.191.111.26
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇧🇪 BE 35 - kele
+  type: vmess
+  server: 82.152.192.231
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇧🇪 BE 36 - kele
+  type: vmess
+  server: 82.152.192.50
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -494,6 +392,13 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇧🇪 BE 37 - kele
+  type: ss
+  server: 188.191.111.49
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -536,15 +441,6 @@ proxy-groups:
   - 🇧🇪 BE 35 - kele
   - 🇧🇪 BE 36 - kele
   - 🇧🇪 BE 37 - kele
-  - 🇧🇪 BE 38 - kele
-  - 🇧🇪 BE 39 - kele
-  - 🇧🇪 BE 40 - kele
-  - 🇧🇪 BE 41 - kele
-  - 🇧🇪 BE 42 - kele
-  - 🇧🇪 BE 43 - kele
-  - 🇧🇪 BE 44 - kele
-  - 🇧🇪 BE 45 - kele
-  - 🇧🇪 BE 46 - kele
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -587,14 +483,5 @@ proxy-groups:
   - 🇧🇪 BE 35 - kele
   - 🇧🇪 BE 36 - kele
   - 🇧🇪 BE 37 - kele
-  - 🇧🇪 BE 38 - kele
-  - 🇧🇪 BE 39 - kele
-  - 🇧🇪 BE 40 - kele
-  - 🇧🇪 BE 41 - kele
-  - 🇧🇪 BE 42 - kele
-  - 🇧🇪 BE 43 - kele
-  - 🇧🇪 BE 44 - kele
-  - 🇧🇪 BE 45 - kele
-  - 🇧🇪 BE 46 - kele
 rules:
 - MATCH,PROXIES
